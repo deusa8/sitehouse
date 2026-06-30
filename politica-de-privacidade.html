@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Sitehouse</title>
+  <meta name="description" content="Política de Privacidade da Sitehouse conforme a Lei Geral de Proteção de Dados (LGPD) e o Regulamento Geral de Proteção de Dados (RGPD).">
+  <link rel="canonical" href="https://sitehouse.com.br/politica-de-privacidade.html">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .page-hero { background: var(--paper-2); padding-block: 56px; border-bottom: 1px solid var(--line); }
+    .page-hero__label { display: inline-block; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-1); margin-bottom: 12px; }
+    .page-hero__h1 { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 700; letter-spacing: -.01em; color: var(--ink); margin-bottom: 12px; }
+    .page-hero__meta { font-size: .875rem; color: var(--ink-soft); }
+    .legal-layout { display: grid; grid-template-columns: 220px 1fr; gap: 56px; align-items: start; }
+    .legal-nav { position: sticky; top: 88px; }
+    .legal-nav__title { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 12px; }
+    .legal-nav a { display: block; font-size: .875rem; color: var(--ink-soft); padding: 6px 0; border-left: 2px solid var(--line); padding-left: 12px; transition: color .15s, border-color .15s; }
+    .legal-nav a:hover { color: var(--accent-1); border-color: var(--accent-1); }
+    .legal-content h2 { font-size: 1.25rem; font-weight: 700; color: var(--ink); margin-top: 48px; margin-bottom: 16px; padding-top: 24px; border-top: 1px solid var(--line); letter-spacing: -.01em; }
+    .legal-content h2:first-child { margin-top: 0; border-top: none; padding-top: 0; }
+    .legal-content p { font-size: .9375rem; color: var(--ink-2); line-height: 1.8; margin-bottom: 16px; }
+    .legal-content ul { margin-bottom: 16px; padding-left: 0; display: flex; flex-direction: column; gap: 8px; }
+    .legal-content ul li { font-size: .9375rem; color: var(--ink-2); line-height: 1.7; display: flex; gap: 10px; }
+    .legal-content ul li::before { content: '—'; color: var(--accent-1); flex-shrink: 0; }
+    .legal-content a { color: var(--accent-1); text-decoration: underline; }
+    @media (max-width: 768px) { .legal-layout { grid-template-columns: 1fr; } .legal-nav { display: none; } }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo" aria-label="Sitehouse — início">
+          <img src="imagens/logo-sitehouse.png" alt="Sitehouse" class="header__logo-img">
+        </a>
+        <nav class="nav" id="nav" aria-label="Menu principal">
+          <a href="index.html" class="nav__link">Home</a>
+          <a href="gestao-google-ads.html" class="nav__link">Google Ads</a>
+          <a href="hospedagem-gerenciada.html" class="nav__link">Hospedagem</a>
+          <div class="nav__item">
+            <button class="nav__link nav__link--drop" aria-haspopup="true" aria-expanded="false">
+              Mais serviços
+              <svg class="nav__chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nav__dropdown" role="menu">
+              <a href="criacao-de-sites.html" class="nav__dropdown-link" role="menuitem">Criação de Sites</a>
+              <a href="chatbots-e-ia.html" class="nav__dropdown-link" role="menuitem">Inteligência Artificial</a>
+              <a href="conteudo-e-geo.html" class="nav__dropdown-link" role="menuitem">SEO &amp; GEO</a>
+            </div>
+          </div>
+          <a href="portfolio.html" class="nav__link">Portfólio</a>
+          <a href="contato.html" class="nav__link">Contato</a>
+        </nav>
+        <div class="header__cta">
+          <a href="https://wa.me/55XXXXXXXXXX" class="btn btn--primary btn--sm" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <button class="nav__toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="page-hero">
+      <div class="container">
+        <span class="page-hero__label">Legal</span>
+        <h1 class="page-hero__h1">Política de Privacidade</h1>
+        <p class="page-hero__meta">Última atualização: junho de 2026 · Conforme LGPD (Lei nº 13.709/2018) e RGPD (UE 2016/679)</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="legal-layout">
+
+          <nav class="legal-nav" aria-label="Índice da política">
+            <div class="legal-nav__title">Índice</div>
+            <a href="#quem-somos">Quem somos</a>
+            <a href="#dados-coletados">Dados coletados</a>
+            <a href="#finalidade">Finalidade</a>
+            <a href="#base-legal">Base legal</a>
+            <a href="#compartilhamento">Compartilhamento</a>
+            <a href="#retencao">Retenção</a>
+            <a href="#direitos">Seus direitos</a>
+            <a href="#cookies">Cookies</a>
+            <a href="#seguranca">Segurança</a>
+            <a href="#contato-dpo">Contato</a>
+          </nav>
+
+          <div class="legal-content">
+
+            <h2 id="quem-somos">1. Quem somos</h2>
+            <p>A Sitehouse (sitehouse.com.br) é uma empresa de serviços digitais com atuação no Brasil e em Portugal, responsável pelo tratamento dos dados pessoais coletados neste site. Para fins da LGPD, atuamos como <strong>controladora</strong> dos dados.</p>
+
+            <h2 id="dados-coletados">2. Dados que coletamos</h2>
+            <p>Coletamos apenas os dados necessários para prestar nossos serviços:</p>
+            <ul>
+              <li><strong>Dados de contato:</strong> nome, e-mail, telefone e nome da empresa, fornecidos voluntariamente pelo formulário de contato ou WhatsApp.</li>
+              <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, páginas visitadas e tempo de permanência, coletados automaticamente por cookies analíticos.</li>
+              <li><strong>Dados de comunicação:</strong> conteúdo das mensagens trocadas por e-mail ou WhatsApp.</li>
+            </ul>
+            <p>Não coletamos dados sensíveis (saúde, origem racial, convicções religiosas, dados biométricos) nem dados de menores de 18 anos.</p>
+
+            <h2 id="finalidade">3. Para que usamos seus dados</h2>
+            <ul>
+              <li>Responder suas solicitações e enviar orçamentos</li>
+              <li>Executar contratos de prestação de serviços</li>
+              <li>Enviar comunicações relacionadas ao seu projeto (não enviamos spam)</li>
+              <li>Analisar o desempenho do site para melhorar a experiência</li>
+              <li>Cumprir obrigações legais e regulatórias</li>
+            </ul>
+
+            <h2 id="base-legal">4. Base legal para o tratamento</h2>
+            <p>Tratamos seus dados com base nas seguintes hipóteses legais da LGPD (art. 7º):</p>
+            <ul>
+              <li><strong>Consentimento</strong> — para cookies não essenciais e comunicações de marketing.</li>
+              <li><strong>Execução de contrato</strong> — para prestação dos serviços contratados.</li>
+              <li><strong>Legítimo interesse</strong> — para responder contatos e manter segurança do site.</li>
+              <li><strong>Cumprimento de obrigação legal</strong> — para emissão de notas fiscais e registros obrigatórios.</li>
+            </ul>
+
+            <h2 id="compartilhamento">5. Compartilhamento de dados</h2>
+            <p>Não vendemos nem comercializamos dados pessoais. Compartilhamos apenas quando necessário:</p>
+            <ul>
+              <li><strong>Ferramentas de análise:</strong> Google Analytics (com IP anonimizado).</li>
+              <li><strong>Serviços de e-mail:</strong> servidores de e-mail hospedados em infraestrutura própria (Hetzner, Alemanha).</li>
+              <li><strong>Obrigação legal:</strong> quando exigido por autoridade competente.</li>
+            </ul>
+            <p>Todos os fornecedores são selecionados com critérios de segurança e adequação à LGPD/RGPD.</p>
+
+            <h2 id="retencao">6. Por quanto tempo guardamos seus dados</h2>
+            <ul>
+              <li><strong>Dados de contato e comunicação:</strong> pelo período do relacionamento comercial e até 5 anos após o encerramento, para fins de defesa em processo legal.</li>
+              <li><strong>Dados fiscais:</strong> 5 anos, conforme legislação tributária brasileira.</li>
+              <li><strong>Dados de navegação (cookies):</strong> conforme configurado em cada ferramenta, geralmente 13 meses.</li>
+            </ul>
+
+            <h2 id="direitos">7. Seus direitos</h2>
+            <p>Conforme a LGPD (art. 18) e o RGPD (art. 15 a 22), você tem direito a:</p>
+            <ul>
+              <li>Confirmar se tratamos seus dados e acessá-los</li>
+              <li>Corrigir dados incompletos, inexatos ou desatualizados</li>
+              <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários</li>
+              <li>Portabilidade dos dados a outro fornecedor de serviço</li>
+              <li>Revogar o consentimento a qualquer momento</li>
+              <li>Opor-se ao tratamento baseado em legítimo interesse</li>
+              <li>Apresentar reclamação à ANPD (Brasil) ou à autoridade supervisora competente (Portugal/UE)</li>
+            </ul>
+            <p>Para exercer seus direitos, entre em contato pelo e-mail <a href="mailto:privacidade@sitehouse.com.br">privacidade@sitehouse.com.br</a>. Respondemos em até 15 dias úteis.</p>
+
+            <h2 id="cookies">8. Cookies</h2>
+            <p>Utilizamos cookies para:</p>
+            <ul>
+              <li><strong>Essenciais:</strong> funcionamento do site (não requerem consentimento).</li>
+              <li><strong>Analíticos:</strong> Google Analytics para entender como o site é usado (requerem consentimento).</li>
+            </ul>
+            <p>Você pode gerenciar suas preferências de cookies nas configurações do seu navegador ou através do nosso aviso de cookies.</p>
+
+            <h2 id="seguranca">9. Segurança</h2>
+            <p>Adotamos medidas técnicas e organizacionais adequadas para proteger seus dados:</p>
+            <ul>
+              <li>Transmissão criptografada via HTTPS/TLS</li>
+              <li>Servidor com firewall, monitoramento e controle de acesso</li>
+              <li>Acesso restrito aos dados apenas a colaboradores autorizados</li>
+              <li>Backups regulares com retenção controlada</li>
+            </ul>
+            <p>Em caso de incidente de segurança que possa afetar seus dados, notificaremos a ANPD e os titulares afetados nos prazos legais.</p>
+
+            <h2 id="contato-dpo">10. Contato e Encarregado (DPO)</h2>
+            <p>Para dúvidas, solicitações ou reclamações sobre privacidade:</p>
+            <ul>
+              <li><strong>E-mail:</strong> <a href="mailto:privacidade@sitehouse.com.br">privacidade@sitehouse.com.br</a></li>
+              <li><strong>Site:</strong> <a href="contato.html">sitehouse.com.br/contato</a></li>
+            </ul>
+            <p>Esta política pode ser atualizada periodicamente. A versão vigente sempre estará disponível nesta página com a data de atualização indicada no topo.</p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo"><img src="imagens/logo-sh-branco.png" alt="Sitehouse" class="footer__logo-img"></div>
+          <p class="footer__tagline">Mais de 20 anos colocando empresas na internet — Google Ads, sites, IA e hospedagem num só parceiro.</p>
+        </div>
+        <div>
+          <div class="footer__heading">Serviços</div>
+          <nav class="footer__links">
+            <a href="gestao-google-ads.html">Google Ads</a>
+            <a href="hospedagem-gerenciada.html">Hospedagem Gerenciada</a>
+            <a href="criacao-de-sites.html">Criação de Sites</a>
+            <a href="chatbots-e-ia.html">Chatbots com IA</a>
+            <a href="conteudo-e-geo.html">SEO &amp; GEO</a>
+          </nav>
+        </div>
+        <div>
+          <div class="footer__heading">Empresa</div>
+          <nav class="footer__links">
+            <a href="portfolio.html">Portfólio</a>
+            <a href="contato.html">Contato</a>
+            <a href="politica-de-privacidade.html">Política de Privacidade</a>
+          </nav>
+        </div>
+        <div>
+          <div class="footer__heading">Contato</div>
+          <div class="footer__links">
+            <a href="https://wa.me/55XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:contato@sitehouse.com.br">contato@sitehouse.com.br</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Sitehouse. Todos os direitos reservados.</span>
+        <a href="politica-de-privacidade.html">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+
+</body>
+</html>

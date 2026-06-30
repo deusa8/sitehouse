@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(*.html)",
+      "Edit(*.css)",
+      "Edit(*.js)",
+      "Write(*.html)",
+      "Write(*.css)",
+      "Write(*.js)"
+    ]
+  }
+}

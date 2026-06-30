@@ -1,0 +1,41 @@
+# Sitehouse
+
+> Empresa de web com mais de 20 anos de mercado, especializada em Google Ads, criação de sites, hospedagem gerenciada, chatbots com inteligência artificial e otimização para busca e IA (SEO e GEO).
+
+## Sobre
+
+A Sitehouse atua desde 2006 ajudando empresas a atrair, converter e atender clientes pela internet. Mais de 250 clientes atendidos, alguns desde a fundação. Atendimento remoto em todo o Brasil.
+
+## Serviços
+
+- **Gestão de Google Ads** — Campanhas com landing page integrada. A mesma equipe faz o anúncio e a página, melhorando o Índice de Qualidade e reduzindo o custo por clique. [/gestao-google-ads.html](https://sitehouse.com.br/gestao-google-ads.html)
+- **Hospedagem Gerenciada** — Servidor dedicado Hetzner com cPanel, segurança ativa (CSF + Imunify360), backups diários, SSL e suporte direto de quem administra o servidor. [/hospedagem-gerenciada.html](https://sitehouse.com.br/hospedagem-gerenciada.html)
+- **Criação de Sites e Landing Pages** — Sites institucionais, landing pages e e-commerces rápidos, responsivos e otimizados para conversão, SEO e GEO. [/criacao-de-sites.html](https://sitehouse.com.br/criacao-de-sites.html)
+- **Chatbots com Inteligência Artificial** — Chatbots para WhatsApp e site com IA para atendimento automático, captação de leads e pré-venda 24h. [/chatbots-e-ia.html](https://sitehouse.com.br/chatbots-e-ia.html)
+- **SEO e GEO** — Otimização para mecanismos de busca (Google) e para respostas de assistentes de IA (ChatGPT, Gemini, Perplexity). [/conteudo-e-geo.html](https://sitehouse.com.br/conteudo-e-geo.html)
+
+## Diferenciais
+
+- Mais de 20 anos de mercado e mais de 250 clientes atendidos
+- Campanha de Google Ads e landing page feitas pela mesma equipe
+- Servidor próprio dedicado com suporte direto (não call center)
+- IA aplicada de forma prática: chatbots, GEO e automações
+- Atendimento de ponta a ponta: do domínio à campanha
+
+## Contato
+
+- Site: https://sitehouse.com.br
+- E-mail: contato@sitehouse.com.br
+- Contato: https://sitehouse.com.br/contato.html
+
+## Páginas do site
+
+- [Home](https://sitehouse.com.br/)
+- [Google Ads](https://sitehouse.com.br/gestao-google-ads.html)
+- [Hospedagem Gerenciada](https://sitehouse.com.br/hospedagem-gerenciada.html)
+- [Criação de Sites](https://sitehouse.com.br/criacao-de-sites.html)
+- [Chatbots com IA](https://sitehouse.com.br/chatbots-e-ia.html)
+- [SEO e GEO](https://sitehouse.com.br/conteudo-e-geo.html)
+- [Portfólio](https://sitehouse.com.br/portfolio.html)
+- [Contato](https://sitehouse.com.br/contato.html)
+- [Política de Privacidade](https://sitehouse.com.br/politica-de-privacidade.html)
