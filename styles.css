@@ -1113,7 +1113,8 @@ ul  { list-style: none; }
   .plans         { grid-template-columns: 1fr 1fr; }
   .about-summary { grid-template-columns: 1fr; }
   .pillars       { grid-template-columns: 1fr 1fr; }
-  .stats-strip__grid { grid-template-columns: 1fr 1fr; gap: 40px 24px; }
+  .stats-strip__grid { grid-template-columns: 1fr 1fr; }
+  .stats-strip__item:nth-child(2)::after { display: none; }
 }
 
 @media (max-width: 768px) {
@@ -1180,8 +1181,8 @@ ul  { list-style: none; }
   .form-row    { grid-template-columns: 1fr; }
   .contact-form{ padding: 24px; }
   .about-summary__stats { grid-template-columns: 1fr; }
-  .stats-strip { padding-block: 56px; }
-  .stats-strip__grid { grid-template-columns: 1fr; gap: 36px; }
+  .stats-strip__grid { grid-template-columns: 1fr 1fr; }
+  .stats-strip__item::after { display: none; }
   .pillar-row { grid-template-columns: 48px 1fr; gap: 18px; }
   .pillar-row__num { width: 48px; height: 48px; font-size: 1rem; }
   .pillar-row:not(:last-child)::before { left: 23px; top: 48px; }
@@ -1952,36 +1953,47 @@ ul  { list-style: none; }
 
 /* ── Stats strip (números de destaque pós-hero) ── */
 .stats-strip {
-  background: var(--paper-2);
-  padding-block: 96px;
+  background: var(--dark-hero);
+  padding-block: 56px;
 }
 
 .stats-strip__grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 32px;
 }
 
 .stats-strip__item {
   text-align: center;
+  padding: 24px 32px;
+  position: relative;
+}
+
+.stats-strip__item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 20%;
+  height: 60%;
+  width: 1px;
+  background: rgba(255,255,255,.12);
 }
 
 .stats-strip__num {
   font-family: var(--font);
   font-weight: 700;
-  font-size: clamp(3rem, 7vw, 6.5rem);
-  line-height: 1;
-  color: var(--accent-1);
-  letter-spacing: -.02em;
-  margin-bottom: 12px;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.1;
+  color: var(--accent-light);
+  letter-spacing: -.01em;
+  margin-bottom: 6px;
 }
 
 .stats-strip__label {
   font-size: .8rem;
   font-weight: 400;
-  letter-spacing: .12em;
+  letter-spacing: .1em;
   text-transform: uppercase;
-  color: var(--ink-soft);
+  color: rgba(255,255,255,.45);
 }
 
 /* ── Faixa de credibilidade (logos) ── */
